@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinUI3ComGenerators (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinUI3ComGenerators (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
